@@ -10,40 +10,77 @@ Lectures: Tongtong Li, Introduction to Digital Communication Systems, https://ww
 
 Lectures: Mingyue Ji, ECE5520 Digital Communications System, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-1) D/A at the transmitter:
+1) Sampling theory 
 
- https://www.scirp.org/html/10_70114_153.htm
+   Sampling theory, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-2) Detection and Estimation of Signals in Noise 
 
-https://courses.washington.edu/ee506/handouts/slides1.pdf\\
+2) Linear-time Invariant system 
 
-https://wuj.hosted.uark.edu/teaching/eleg5633/eleg5633_slides6_detection_deterministic.pdf\\
-
-Appendix A Detection and estimation in additive Gaussian noise: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
+   Properties of LTI system, https://www.tutorialspoint.com/signals-and-systems-properties-of-linear-time-invariant-lti-systems
 
 
 3) FS/FT/DTFT/DFT/FFT 
 
-https://www.robots.ox.ac.uk/~sjrob/Teaching/SP/l7.pdf\\
+   https://www.robots.ox.ac.uk/~sjrob/Teaching/SP/l7.pdf\\
 
-Sampling, FT, DTFT, DFT  https://www.ece.rutgers.edu/~psannuti/ece345/FT-DTFT-DFT.pdf\\
+   Sampling, FT, DTFT, DFT  https://www.ece.rutgers.edu/~psannuti/ece345/FT-DTFT-DFT.pdf\\
 
-4) OFDM  
+4) Power spectrum density
 
-Introduction to OFDM: http://bwrcs.eecs.berkeley.edu/Classes/EE225C/Lectures/Lec16_ofdm.pdf\\
+   Power Spectral Density, https://www.probabilitycourse.com/chapter10/10_2_1_power_spectral_density.php \\ 
 
-2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
+   FFT and Power Spectral Density, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-5) Constellation mapping:
+5) Source coding and Channel coding
+   
+   Source coding: Huffman coding, Lempel–Ziv–Welch
 
-KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
+   Channel coding: Hamming codes, BCH, Reed-Solomon codes, Convolutional codes, Turbo codes, LDP codes
 
-6) Matched Filter
+6) Constellation mapping:
 
-Matched Filter-Wikipedia, https://en.wikipedia.org/wiki/Matched_filter\\
+   KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
 
-What is a matched filter? https://www.youtube.com/watch?v=Ci-EjiMJo3I
+7) OFDM vs FDM, CP, GI
+
+   Introduction to OFDM: http://bwrcs.eecs.berkeley.edu/Classes/EE225C/Lectures/Lec16_ofdm.pdf\\
+
+   2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
+
+8) D/A at the transmitter:
+
+   https://www.scirp.org/html/10_70114_153.htm
+
+
+9) Matched Filter
+
+   Matched Filter-Wikipedia, https://en.wikipedia.org/wiki/Matched_filter\\
+
+   What is a matched filter? https://www.youtube.com/watch?v=Ci-EjiMJo3I
+
+
+10) MultiPath channel/ISI/Eye pattern/flat and selective fading:
+
+     2 Introduction to OFDM ITS Wiki, https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
+
+     Multipath Fading, https://www.electronics-notes.com/articles/antennas-propagation/propagation-overview/multipath-fading.php
+
+
+
+11) Signal detection, phase/frequency offset compensation, channel estimation and equilibrium
+
+   Detection and Estimation of Signals in Noise, https://courses.washington.edu/ee506/handouts/slides1.pdf\\
+
+   https://wuj.hosted.uark.edu/teaching/eleg5633/eleg5633_slides6_detection_deterministic.pdf\\
+
+   Appendix A Detection and estimation in additive Gaussian noise: 
+   https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
+
+
+
+
+
 
 **MIMO/Massive MIMO**
 
