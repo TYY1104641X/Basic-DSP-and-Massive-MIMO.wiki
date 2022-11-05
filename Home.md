@@ -79,6 +79,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
 12) Data Frame synchronization, OFDM frequency offset compensation, FFT, phase offset compensation, channel estimation, equilibrium, BCC/LDPC decoding, CRC decoding, Constellation Demapping
 
+    2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
 
 
 
