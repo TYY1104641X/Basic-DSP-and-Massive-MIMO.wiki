@@ -4,11 +4,11 @@ Welcome to the Massive-MIMO wiki!
 
 0) Lectures and quick summary
 
-   Digital communication-Quick Guide: https://www.tutorialspoint.com/digital_communication/digital_communication_quick_guide.htm\\
+   Digital communication-Quick Guide, https://www.tutorialspoint.com/digital_communication/digital_communication_quick_guide.htm
 
-   Lectures: Tongtong Li, Introduction to Digital Communication Systems, https://www.egr.msu.edu/~tongli/teaching/ece865/Introduction\\
+   Lectures: Tongtong Li, Introduction to Digital Communication Systems,  https://www.egr.msu.edu/~tongli/teaching/ece865/Introduction
 
-   Lectures: Mingyue Ji, ECE5520 Digital Communications System, https://my.ece.utah.edu/~u6007330/ECE5520.html
+   Lectures: Mingyue Ji, ECE5520 Digital Communications System,  https://my.ece.utah.edu/~u6007330/ECE5520.html
 
 1) Sampling theory 
 
