@@ -77,7 +77,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
       Appendix A Detection and estimation in additive Gaussian noise: 
       https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
 
-12) Data Frame synchronization, OFDM phase/frequency offset compensation, FFT, channel estimation, equilibrium, BCC/LDPC decoding, CRC decoding, Constellation Demapping
+12) Data Frame synchronization, OFDM frequency offset compensation, FFT, phase offset compensation, channel estimation, equilibrium, BCC/LDPC decoding, CRC decoding, Constellation Demapping
 
 
 **MIMO/Massive MIMO**
