@@ -70,12 +70,12 @@ Welcome to the Massive-MIMO wiki!
 
 11) Signal detection, phase/frequency offset compensation, channel estimation and equilibrium
 
-   Detection and Estimation of Signals in Noise, https://courses.washington.edu/ee506/handouts/slides1.pdf\\
+     Detection and Estimation of Signals in Noise, https://courses.washington.edu/ee506/handouts/slides1.pdf\\
 
-   https://wuj.hosted.uark.edu/teaching/eleg5633/eleg5633_slides6_detection_deterministic.pdf\\
+      https://wuj.hosted.uark.edu/teaching/eleg5633/eleg5633_slides6_detection_deterministic.pdf\\
 
-   Appendix A Detection and estimation in additive Gaussian noise: 
-   https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
+      Appendix A Detection and estimation in additive Gaussian noise: 
+      https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
 
 
 
@@ -84,13 +84,13 @@ Welcome to the Massive-MIMO wiki!
 
 **MIMO/Massive MIMO**
 
-1) An Overview of Massive MIMO: Benefits and Challenges https://ieeexplore.ieee.org/document/6798744
+     1) An Overview of Massive MIMO: Benefits and Challenges https://ieeexplore.ieee.org/document/6798744
 
-2) Introduction to MIMO and Massive MIMO https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119331797.app2
+     2) Introduction to MIMO and Massive MIMO https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119331797.app2
 
-3) Wireless communication (SISO-SIMO-MISO-MIMO)  http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
+     3) Wireless communication (SISO-SIMO-MISO-MIMO)  http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
 **AI in 6G**
 
-1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G: https://arxiv.org/pdf/2109.11320.pdf
+     1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G: https://arxiv.org/pdf/2109.11320.pdf
