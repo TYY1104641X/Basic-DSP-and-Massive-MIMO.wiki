@@ -84,13 +84,13 @@ Welcome to the Massive-MIMO wiki!
 
 **MIMO/Massive MIMO**
 
-     1) An Overview of Massive MIMO: Benefits and Challenges https://ieeexplore.ieee.org/document/6798744
+     1) An Overview of Massive MIMO: Benefits and Challenges, https://ieeexplore.ieee.org/document/6798744
 
-     2) Introduction to MIMO and Massive MIMO https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119331797.app2
+     2) Introduction to MIMO and Massive MIMO, https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119331797.app2
 
-     3) Wireless communication (SISO-SIMO-MISO-MIMO)  http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
+     3) Wireless communication (SISO-SIMO-MISO-MIMO),  http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
 **AI in 6G**
 
-     1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G: https://arxiv.org/pdf/2109.11320.pdf
+     1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G, https://arxiv.org/pdf/2109.11320.pdf
