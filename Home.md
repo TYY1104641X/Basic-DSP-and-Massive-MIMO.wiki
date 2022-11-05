@@ -79,9 +79,6 @@ Welcome to the Massive-MIMO wiki!
 
 
 
-
-
-
 **MIMO/Massive MIMO**
 
      1) An Overview of Massive MIMO: Benefits and Challenges, 
@@ -94,6 +91,11 @@ Welcome to the Massive-MIMO wiki!
         http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
+
+
+
+
 **AI in 6G**
 
-     1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G, https://arxiv.org/pdf/2109.11320.pdf
+     1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G,
+        https://arxiv.org/pdf/2109.11320.pdf
