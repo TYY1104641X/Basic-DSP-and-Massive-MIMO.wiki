@@ -3,31 +3,46 @@ Welcome to the Massive-MIMO wiki!
 **DSP**
 
 0) Lectures and quick summary
+
 Digital communication-Quick Guide: https://www.tutorialspoint.com/digital_communication/digital_communication_quick_guide.htm\\
+
 Lectures: Tongtong Li, Introduction to Digital Communication Systems, https://www.egr.msu.edu/~tongli/teaching/ece865/Introduction\\
+
 Lectures: Mingyue Ji, ECE5520 Digital Communications System, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-1) D/A at the transmitter: https://www.scirp.org/html/10_70114_153.htm
+1) D/A at the transmitter:
+
+ https://www.scirp.org/html/10_70114_153.htm
 
 2) Detection and Estimation of Signals in Noise 
+
 https://courses.washington.edu/ee506/handouts/slides1.pdf\\
+
 https://wuj.hosted.uark.edu/teaching/eleg5633/eleg5633_slides6_detection_deterministic.pdf\\
+
 Appendix A Detection and estimation in additive Gaussian noise: https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
 
 
 3) FS/FT/DTFT/DFT/FFT 
+
 https://www.robots.ox.ac.uk/~sjrob/Teaching/SP/l7.pdf\\
+
 Sampling, FT, DTFT, DFT  https://www.ece.rutgers.edu/~psannuti/ece345/FT-DTFT-DFT.pdf\\
 
 4) OFDM  
+
 Introduction to OFDM: http://bwrcs.eecs.berkeley.edu/Classes/EE225C/Lectures/Lec16_ofdm.pdf\\
+
 2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
 
 5) Constellation mapping:
+
 KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
 
 6) Matched Filter
+
 Matched Filter-Wikipedia, https://en.wikipedia.org/wiki/Matched_filter\\
+
 What is a matched filter? https://www.youtube.com/watch?v=Ci-EjiMJo3I
 
 **MIMO/Massive MIMO**
@@ -39,5 +54,6 @@ What is a matched filter? https://www.youtube.com/watch?v=Ci-EjiMJo3I
 3) Wireless communication (SISO-SIMO-MISO-MIMO)  http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
-AI in 6G
+**AI in 6G**
+
 1) Nine Challenges in Artificial Intelligence and Wireless Communications for 6G: https://arxiv.org/pdf/2109.11320.pdf
