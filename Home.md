@@ -68,7 +68,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
 
 
-11) Signal detection, phase/frequency offset compensation, channel estimation and equilibrium
+11) Signal detection
 
      Detection and Estimation of Signals in Noise, https://courses.washington.edu/ee506/handouts/slides1.pdf\\
 
@@ -77,6 +77,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
       Appendix A Detection and estimation in additive Gaussian noise: 
       https://web.stanford.edu/~dntse/Chapters_PDF/Fundamentals_Wireless_Communication_AppendixA.pdf
 
+12) Data Frame synchronization, OFDM phase/frequency offset compensation, FFT, channel estimation, equilibrium, BCC/LDPC decoding, CRC decoding, Constellation Demapping
 
 
 **MIMO/Massive MIMO**
