@@ -32,7 +32,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    FFT and Power Spectral Density, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-5) Source coding and Channel coding
+5) Source coding and Channel coding (discussed separatedly)
    
    Source coding: Huffman coding, Lempel–Ziv–Welch
 
