@@ -84,13 +84,13 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
 **MIMO/Massive MIMO**
 
-     1) An Overview of Massive MIMO: Benefits and Challenges, 
+  1 An Overview of Massive MIMO: Benefits and Challenges, 
         https://ieeexplore.ieee.org/document/6798744
 
-     2) Introduction to MIMO and Massive MIMO,
+  2 Introduction to MIMO and Massive MIMO,
         https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781119331797.app2
 
-     3) Wireless communication (SISO-SIMO-MISO-MIMO),  
+  3 Wireless communication (SISO-SIMO-MISO-MIMO),  
         http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
