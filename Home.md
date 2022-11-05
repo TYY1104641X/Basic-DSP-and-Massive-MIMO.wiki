@@ -1,4 +1,4 @@
-Welcome to the Massive-MIMO wiki!
+Welcome to the DSP-and-Massive-MIMO wiki!
 
 **DSP**
 
