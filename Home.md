@@ -80,6 +80,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 12) Data Frame synchronization, OFDM frequency offset compensation, FFT, phase offset compensation, channel estimation, equilibrium, BCC/LDPC decoding, CRC decoding, Constellation Demapping
 
 
+
+
 **MIMO/Massive MIMO**
 
      1) An Overview of Massive MIMO: Benefits and Challenges, 
@@ -92,9 +94,11 @@ Welcome to the DSP-and-Massive-MIMO wiki!
         http://www.ee.ic.ac.uk/bruno.clerckx/All.pdf
 
 
+**My Publications**
 
+1) Improved joint antenna selection and user scheduling for massive MIMO systems, https://ieeexplore.ieee.org/abstract/document/7959971
 
-
+2) Energy Efficiency Maximization for MISO Systems with Total and Per-antenna Power Constraints, https://ieeexplore.ieee.org/abstract/document/8471849
 
 **AI in 6G**
 
