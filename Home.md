@@ -10,7 +10,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Lectures: Mingyue Ji, ECE5520 Digital Communications System,  https://my.ece.utah.edu/~u6007330/ECE5520.html
 
-1) Sampling theory 
+1) Sampling theory
 
    Sampling theory, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
@@ -53,7 +53,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
    https://www.scirp.org/html/10_70114_153.htm
 
 
-9) Matched Filter
+9) Matched Filter/LPF/Raised cosine filter
 
    Matched Filter-Wikipedia, https://en.wikipedia.org/wiki/Matched_filter\\
 
