@@ -85,7 +85,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
 **MIMO/Massive MIMO**
 
-  1 An Overview of Massive MIMO: Benefits and Challenges, 
+  1) An Overview of Massive MIMO: Benefits and Challenges, 
         https://ieeexplore.ieee.org/document/6798744
 
   2) Introduction to MIMO and Massive MIMO,
