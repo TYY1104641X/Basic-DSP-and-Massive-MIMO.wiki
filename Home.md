@@ -26,6 +26,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Sampling, FT, DTFT, DFT  https://www.ece.rutgers.edu/~psannuti/ece345/FT-DTFT-DFT.pdf\\
 
+   FS and FT, https://rundle.physics.ucdavis.edu/PHYGEO30/Fourier_Transforms.pdf\\
+
 4) Power spectrum density
 
    Power Spectral Density, https://www.probabilitycourse.com/chapter10/10_2_1_power_spectral_density.php \\ 
