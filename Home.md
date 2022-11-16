@@ -67,6 +67,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    FIR https://www.youtube.com/watch?v=loHy8v9A8LY
 
+   Overview of FIR/IIR, https://allsignalprocessing.com/ASP-Downloads/IntroductiontoFilterDesign/Concepts%20Slides%20Overview%20of%20FIR%20and%20IIR%20Filters.pdf
+
 
 10) MultiPath channel/ISI/Eye pattern/flat and selective fading:
 
