@@ -73,6 +73,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Digital Filter Design: FIR vs IIR Filters, https://www.linkedin.com/pulse/digital-filter-design-fir-vs-iir-filters-william-fehlhaber/
 
+   FIR Filter Design by Windowing: Concepts and the Rectangular Window, https://www.allaboutcircuits.com/technical-articles/finite-impulse-response-filter-design-by-windowing-part-i-concepts-and-rect/
 
 10) MultiPath channel/ISI/Eye pattern/flat and selective fading:
 
