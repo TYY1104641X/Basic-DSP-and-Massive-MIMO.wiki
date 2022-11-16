@@ -59,11 +59,13 @@ Welcome to the DSP-and-Massive-MIMO wiki!
    https://www.scirp.org/html/10_70114_153.htm
 
 
-9) Matched Filter/LPF/Raised cosine filter
+9) Matched Filter/LPF/Raised cosine filter/FIR & IIR
 
    Matched Filter-Wikipedia, https://en.wikipedia.org/wiki/Matched_filter\\
 
    What is a matched filter? https://www.youtube.com/watch?v=Ci-EjiMJo3I
+
+   FIR https://www.youtube.com/watch?v=loHy8v9A8LY
 
 
 10) MultiPath channel/ISI/Eye pattern/flat and selective fading:
