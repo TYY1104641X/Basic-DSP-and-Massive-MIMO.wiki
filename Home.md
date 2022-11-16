@@ -42,6 +42,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Polar Coding Tutorial https://simons.berkeley.edu/sites/default/files/docs/2689/slidesarikan.pdf
 
+   Capacity approaching codes, https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/1a3ad00d83d1d042da3328a8edd9edc2_chap13.pdf
+
 6) Constellation mapping:
 
    KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
