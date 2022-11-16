@@ -38,7 +38,9 @@ Welcome to the DSP-and-Massive-MIMO wiki!
    
    Source coding: Huffman coding, Lempel–Ziv–Welch
 
-   Channel coding: Hamming codes, BCH, Reed-Solomon codes, Convolutional codes, Turbo codes, LDPC codes
+   Channel coding: Hamming codes, BCH, Reed-Solomon codes, Convolutional codes, Turbo codes, LDPC codes, Polar codes
+
+   Polar Coding Tutorial https://simons.berkeley.edu/sites/default/files/docs/2689/slidesarikan.pdf
 
 6) Constellation mapping:
 
