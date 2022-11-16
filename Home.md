@@ -15,9 +15,11 @@ Welcome to the DSP-and-Massive-MIMO wiki!
    Sampling theory, https://my.ece.utah.edu/~u6007330/ECE5520.html
 
 
-2) Linear-time Invariant system 
+2) Linear-time Invariant system and Impulse response
 
    Properties of LTI system, https://www.tutorialspoint.com/signals-and-systems-properties-of-linear-time-invariant-lti-systems
+
+   What Is An Impulse Response? https://www.linkedin.com/pulse/what-impulse-response-william-fehlhaber/
 
 
 3) FS/FT/DTFT/DFT/FFT 
