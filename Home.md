@@ -97,6 +97,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
     2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
 
 
+13) Specific topics: I/Q modulation
+    Analog and Digital I/Q Modulation, https://web.mit.edu/6.02/www/f2006/handouts/Lec9.pdf
 
 **MIMO/Massive MIMO**
 
