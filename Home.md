@@ -46,6 +46,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Capacity approaching codes (LDPC, Turbo), https://ocw.mit.edu/courses/6-451-principles-of-digital-communication-ii-spring-2005/1a3ad00d83d1d042da3328a8edd9edc2_chap13.pdf
 
+   Introduction to channel coding, https://www.sps.tue.nl/people/f-willems/teaching-fw/information-theory-2/information-theory-2-channel-coding-part/
+
 6) Constellation mapping:
 
    KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
