@@ -104,9 +104,9 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
 14) Significant topic: Z-transform
     
-   Z-transform (in signal and system), https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/64490a008c1c5c25c86044351465abf7_MIT6_003F11_lec05.pdf
+      Z-transform (in signal and system), https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/64490a008c1c5c25c86044351465abf7_MIT6_003F11_lec05.pdf
 
-   Z-transform, https://engineering.purdue.edu/~ece438/lecture_notes/legacy_notes/module_1/1.5_z_transform/
+      Z-transform, https://engineering.purdue.edu/~ece438/lecture_notes/legacy_notes/module_1/1.5_z_transform/
 
 
 **MIMO/Massive MIMO**
