@@ -108,6 +108,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
       Z-transform, https://engineering.purdue.edu/~ece438/lecture_notes/legacy_notes/module_1/1.5_z_transform/
 
+      Z-Transform and FIR, https://web.ece.ucsb.edu/~yoga/courses/DiscreteTime/P12_FIR_Ztrans1.pdf
+
 
 **MIMO/Massive MIMO**
 
