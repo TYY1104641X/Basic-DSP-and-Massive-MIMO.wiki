@@ -10,6 +10,9 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Lectures: Mingyue Ji, ECE5520 Digital Communications System,  https://my.ece.utah.edu/~u6007330/ECE5520.html
 
+   Wireless communication system-simulink, https://faculty.nps.edu/rcristi/WiMax/2009-08-20-WiMax.pdf
+
+
 1) Sampling theory
 
    Sampling theory, https://my.ece.utah.edu/~u6007330/ECE5520.html
