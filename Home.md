@@ -58,6 +58,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    2 Introduction to OFDM ITS Wiki: https://its-wiki.no/images/6/6e/Telenor_R_07_08_OFDM%28A%29_for_wireless_communications_ch2-3.pdf
 
+   The Cyclic Prefix for OFDM, https://dspillustrations.com/pages/posts/misc/the-cyclic-prefix-cp-in-ofdm.html
+
 8) D/A at the transmitter:
 
    https://www.scirp.org/html/10_70114_153.htm
