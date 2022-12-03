@@ -107,7 +107,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 13) Specific topics: I/Q modulation
     Analog and Digital I/Q Modulation, https://web.mit.edu/6.02/www/f2006/handouts/Lec9.pdf
 
-14) Significant topic: Z-transform
+14) Significant topic: Z-transform, Laplace transform
     
       Z-transform (in signal and system), https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/64490a008c1c5c25c86044351465abf7_MIT6_003F11_lec05.pdf
 
@@ -115,6 +115,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
       Z-Transform and FIR, https://web.ece.ucsb.edu/~yoga/courses/DiscreteTime/P12_FIR_Ztrans1.pdf
 
+      Laplace transform, https://web.stanford.edu/~boyd/ee102/laplace.pdf
 
 **MIMO/Massive MIMO**
 
