@@ -121,6 +121,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
        
       MMSE: http://eceweb1.rutgers.edu/~csi/ECE541/Chapter6.pdf
 
+      MMSE and matched filter, http://www.comlab.hut.fi/studies/3280/Lectures/ARTM_equalize_2_LinearRx.pdf
+
 **MIMO/Massive MIMO**
 
   1) An Overview of Massive MIMO: Benefits and Challenges, 
