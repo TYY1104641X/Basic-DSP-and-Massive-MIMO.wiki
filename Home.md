@@ -117,6 +117,10 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
       Laplace transform, https://web.stanford.edu/~boyd/ee102/laplace.pdf
 
+15) Least square and MMSE
+       
+      MMSE: http://eceweb1.rutgers.edu/~csi/ECE541/Chapter6.pdf
+
 **MIMO/Massive MIMO**
 
   1) An Overview of Massive MIMO: Benefits and Challenges, 
