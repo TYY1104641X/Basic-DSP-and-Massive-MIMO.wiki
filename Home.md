@@ -51,6 +51,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Introduction to channel coding, https://www.sps.tue.nl/people/f-willems/teaching-fw/information-theory-2/information-theory-2-channel-coding-part/
 
+   LDPC code,  https://yairmz.github.io/LDPC/ldpc_overview/ldpc_overview.html
+
 6) Constellation mapping:
 
    KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
