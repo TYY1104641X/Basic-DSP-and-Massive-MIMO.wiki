@@ -51,7 +51,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Introduction to channel coding, https://www.sps.tue.nl/people/f-willems/teaching-fw/information-theory-2/information-theory-2-channel-coding-part/
 
-   LDPC code (important),  https://yairmz.github.io/LDPC/ldpc_overview/ldpc_overview.html
+   Introduction to LDPC code (important), https://www.itsoc.org/conferences/schools/past-schools/na-school-2009/lecture-files/Costello-3.pdf
 
 6) Constellation mapping:
 
