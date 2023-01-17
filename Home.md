@@ -65,10 +65,11 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    The Cyclic Prefix for OFDM, https://dspillustrations.com/pages/posts/misc/the-cyclic-prefix-cp-in-ofdm.html
 
-8) D/A at the transmitter:
+8) DAC/ADC and RF:
 
-   https://www.scirp.org/html/10_70114_153.htm
-
+   ADC https://www.scirp.org/html/10_70114_153.htm
+   
+   RF, https://www.ti.com/lit/ml/slap127/slap127.pdf
 
 9) Matched Filter/LPF/Raised cosine filter/FIR & IIR
 
