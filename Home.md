@@ -55,6 +55,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    LDPC codes: an introduction: https://www.cs.cmu.edu/afs/cs/project/pscico-guyb/realworld/www/slidesS14/ldpc-amin.pdf
 
+   An introduction to LDPC codes, http://tuk88.free.fr/LDPC/ldpcchap.pdf
+
 6) Constellation mapping:
 
    KRISHNA SANKAR, Scaling factor in QAM, http://www.dsplog.com/2007/09/23/scaling-factor-in-qam/
