@@ -53,7 +53,7 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    Introduction to LDPC code (important), https://www.itsoc.org/conferences/schools/past-schools/na-school-2009/lecture-files/Costello-3.pdf
 
-   LDPC codes: an introduction
+   LDPC codes: an introduction: https://www.cs.cmu.edu/afs/cs/project/pscico-guyb/realworld/www/slidesS14/ldpc-amin.pdf
 
 6) Constellation mapping:
 
