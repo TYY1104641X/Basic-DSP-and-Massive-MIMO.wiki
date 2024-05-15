@@ -69,6 +69,8 @@ Welcome to the DSP-and-Massive-MIMO wiki!
 
    The Cyclic Prefix for OFDM, https://dspillustrations.com/pages/posts/misc/the-cyclic-prefix-cp-in-ofdm.html
 
+   Inpulse response in OFDM system with IFFT https://www.dsprelated.com/thread/13478/impulse-response-in-ofdm-system-using-ifft
+
 8) DAC/ADC and RF:
 
    ADC https://www.scirp.org/html/10_70114_153.htm
